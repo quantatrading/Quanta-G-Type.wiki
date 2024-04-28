@@ -1,6 +1,6 @@
 # Quanta G-Type Configuration Settings
 
-Quanta G-Type is a versatile quant trading strategy designed for both long-term market range trading and high-frequency market making, with optional hedging capabilities on secondary exchanges. This detailed configuration guide aims to assist users in customizing the algorithm to fit their trading needs effectively.
+Quanta G-Type is a versatile quant trading strategy designed for both long-term market range trading. This detailed configuration guide aims to assist users in customising the algorithm to fit their trading needs effectively.
 
 ## Basic Strategy Settings
 
@@ -8,9 +8,9 @@ Quanta G-Type is a versatile quant trading strategy designed for both long-term 
 - **Purpose**: Automatically configures trading parameters based on initial asset holdings, simplifying the setup process for new users.
 - **Impact**: Facilitates ease of use by setting up trading parameters that are ideal for the current portfolio, reducing the need for manual configuration.
 
-### Intervals (INTERVALS) - Default: "1%"
+### Intervals (INTERVALS) - Default: "1"
 - **Purpose**: Defines the percentage above and below the mid-spread price where orders will be placed, affecting how spread out the orders are in the market.
-- **Impact**: Controls trading aggressiveness and responsiveness to price changes, allowing for tighter or more spread out order placements to adapt to different market conditions.
+- **Impact**: Controls trading aggressiveness and responsiveness to price changes, allowing for tighter or more spread out order placements for different market volatility.
 
 ### Lower Bound (LOWER_BOUND) - Default: [Empty]
 - **Purpose**: Sets a defined lower trading limit for operations, acting as a safeguard against trading below certain price levels.
@@ -26,17 +26,17 @@ Quanta G-Type is a versatile quant trading strategy designed for both long-term 
 
 ### Time Frame (PERIOD) - Default: 15
 - **Purpose**: Selects the candlestick time frame for display in the GUI, aiding in visual market analysis.
-- **Impact**: While the algorithm itself is timeframe agnostic, setting this parameter helps traders visually analyze market trends over preferred intervals.
+- **Impact**: While the algorithm itself is timeframe agnostic, setting this parameter helps traders visually analyse market trends over preferred intervals.
 
 ### Min Volume to Sell (MIN_VOLUME_TO_SELL) - Default: 11
-- **Purpose**: Specifies the minimum volume of trades, ensuring compliance with exchange trading minimums.
+- **Purpose**: Specifies the minimum value (in base) of quote selling to base, ensuring compliance with exchange trading minimums.
 - **Impact**: Prevents the placement of orders that are too small to be accepted by the exchange, ensuring all trades meet market requirements.
 
 ## Trading Mode Settings
 
 ### Trading Mode (TRADING_MODE) - Default: auto
 - **Purpose**: Allows selection between automatic, accumulation, decumulation, and rebalance trading strategies.
-- **Impact**: Adapts the trading approach to either focus on asset accumulation, profit realization in base or quote currency, or maintaining a balance between the two, depending on market conditions and trader goals.
+- **Impact**: Adapts the trading approach to either focus on asset accumulation, profit realisation in base or quote currency, or maintaining a balance between the two, depending on market conditions and trader goals.
 
 ### HODL Mode (HODL_MODE) - Default: false
 - **Purpose**: When enabled, this mode prevents selling assets when the market price is below recent highs, promoting asset accumulation.
@@ -45,7 +45,7 @@ Quanta G-Type is a versatile quant trading strategy designed for both long-term 
 ## User Interface Settings
 
 ### Autoconfig GUI (GUI_AUTO_CONFIG) - Default: false
-- **Purpose**: Automatically optimizes the GUI settings for the best user experience.
+- **Purpose**: Automatically optimises the GUI settings for the best user experience.
 - **Impact**: Reduces the need for manual adjustments, providing an optimal visual setup from the start, enhancing user interaction with the trading interface.
 
 ### Show Grid Lines (SHOW_GRID_ORDER_LINES) - Default: true
@@ -76,7 +76,7 @@ Quanta G-Type is a versatile quant trading strategy designed for both long-term 
 
 ### Rebalance Hysteresis (HYSTERESIS) - Default: "2"
 - **Purpose**: Sets a threshold for rebalancing the portfolio, preventing too frequent or unnecessary rebalancing.
-- **Impact**: Ensures that rebalancing only occurs when significant deviations in value are observed, minimizing transaction costs and potential disruption to the asset allocation.
+- **Impact**: Ensures that rebalancing only occurs when significant deviations in value are observed, minimising transaction costs and potential disruption to the asset allocation.
 
 ### Ignore Trades Before (IGNORE_TRADES_BEFORE) - Default: [Empty]
 - **Purpose**: Excludes all trading data before a specified timestamp to focus analysis on relevant trading data.
@@ -98,8 +98,8 @@ Quanta G-Type is a versatile quant trading strategy designed for both long-term 
 - **Purpose**: Logs the profit or loss from each trade, providing a clear financial outcome for each transaction.
 - **Impact**: Essential for performance evaluation, helping to identify which trades are contributing most to overall profitability.
 
-### Store Inventory Unrealized PNL (STORE_INV) - Default: false
-- **Purpose**: Tracks unrealized profit and loss of inventory for external analysis.
+### Store Inventory Unrealised PNL (STORE_INV) - Default: false
+- **Purpose**: Tracks unrealised profit and loss of inventory for external analysis.
 - **Impact**: Critical for ongoing assessment of open positions' profitability, offering insights into potential future gains or losses.
 
 ### Balance Output (BALANCE_OUTPUT) - Default: false
@@ -120,7 +120,7 @@ Quanta G-Type is a versatile quant trading strategy designed for both long-term 
 
 ### Reset Kill Switch (KILL_SWITCH_RESET) - Default: false
 - **Purpose**: Resets the kill switch mechanism after it has been triggered to resume trading.
-- **Impact**: Allows trading to continue after extreme market conditions have stabilized, ensuring the strategy can capitalize on new opportunities.
+- **Impact**: Allows trading to continue after extreme market conditions have stabilised, ensuring the strategy can capitalise on new opportunities.
 
 ### Reset Support Resistance Candles (RESET_SUPRES) - Default: false
 - **Purpose**: Refreshes the candle data used to calculate support and resistance levels in Market Maker mode.
